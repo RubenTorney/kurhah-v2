@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+  <defs>
+    <pattern id="grid24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E4E4E7" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1240" height="560" rx="18" fill="#F7F8FA"/>
+  <rect width="1240" height="560" rx="18" fill="url(#grid24)"/>
+  <rect x="0.75" y="0.75" width="1238.5" height="558.5" rx="17.5" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <rect x="32" y="24" width="469" height="28" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="48" cy="38" r="4.2" fill="#2D6A4F"/>
+  <text x="60" y="42" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">kurhah v2 · hardware efficiency &amp; target deployment matrix</text>
+  <text x="1208" y="42" fill="#71717A" font-size="12" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Ruben Torney · rubentorney.com</text>
+
+  <text x="32" y="88" fill="#111111" font-size="27" font-weight="800" letter-spacing="-0.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Why TKEX0001 v2 Runs 2.55x Faster — VRAM Cache &amp; PCIe Bandwidth</text>
+  <text x="32" y="112" fill="#52525B" font-size="13.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Smaller per-expert blobs fit +53% more experts inside 48 GiB VRAM (2x RTX 3090), slashing PCIe traffic by -56.4%.</text>
+
+  <rect x="32" y="134" width="576" height="196" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="54" y="164" fill="#111111" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">RESIDENT VRAM EXPERT SLOTS (2x RTX 3090 · 48 GiB)</text>
+  <text x="54" y="203" fill="#18181B" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">TKEX_139G_HQ+ (139.5G)</text>
+  <rect x="262" y="190" width="260" height="18" rx="5" fill="#F4F4F5"/>
+  <rect x="262" y="190" width="248" height="18" rx="5" fill="#111111"/>
+  <text x="588" y="203" fill="#111111" font-size="12" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">3,830</text>
+  <text x="262" y="221" fill="#71717A" font-size="10.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+53.1% slots · 89.0% hit</text>
+  <text x="54" y="247" fill="#18181B" font-size="11.5" font-weight="500" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">TKEX_174G_XL  (174.3G)</text>
+  <rect x="262" y="234" width="260" height="18" rx="5" fill="#F4F4F5"/>
+  <rect x="262" y="234" width="197" height="18" rx="5" fill="#52525B"/>
+  <text x="588" y="247" fill="#111111" font-size="12" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">3,032</text>
+  <text x="262" y="265" fill="#71717A" font-size="10.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+21.2% slots · 85.4% hit</text>
+  <text x="54" y="291" fill="#18181B" font-size="11.5" font-weight="500" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Unsloth UD-IQ3 (208.9G)</text>
+  <rect x="262" y="278" width="260" height="18" rx="5" fill="#F4F4F5"/>
+  <rect x="262" y="278" width="162" height="18" rx="5" fill="#D4D4D8"/>
+  <text x="588" y="291" fill="#111111" font-size="12" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2,502</text>
+  <text x="262" y="309" fill="#71717A" font-size="10.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">baseline · 81.6% hit</text>
+  <rect x="632" y="134" width="576" height="196" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="654" y="164" fill="#111111" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PCIe EXPERT STREAMING TRAFFIC (MB / TOKEN · LOWER = FASTER)</text>
+  <text x="654" y="203" fill="#18181B" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">TKEX_139G_HQ+</text>
+  <rect x="810" y="190" width="280" height="18" rx="5" fill="#F4F4F5"/>
+  <rect x="810" y="190" width="115" height="18" rx="5" fill="#2D6A4F"/>
+  <text x="1188" y="203" fill="#111111" font-size="12" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">380.2 MB</text>
+  <text x="810" y="221" fill="#71717A" font-size="10.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">-56.4% PCIe vs Unsloth</text>
+  <text x="654" y="247" fill="#18181B" font-size="11.5" font-weight="500" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">TKEX_174G_XL</text>
+  <rect x="810" y="234" width="280" height="18" rx="5" fill="#F4F4F5"/>
+  <rect x="810" y="234" width="183" height="18" rx="5" fill="#52525B"/>
+  <text x="1188" y="247" fill="#111111" font-size="12" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">602.0 MB</text>
+  <text x="810" y="265" fill="#71717A" font-size="10.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">-30.9% PCIe vs Unsloth</text>
+  <text x="654" y="291" fill="#18181B" font-size="11.5" font-weight="500" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Unsloth UD-IQ3</text>
+  <rect x="810" y="278" width="280" height="18" rx="5" fill="#F4F4F5"/>
+  <rect x="810" y="278" width="265" height="18" rx="5" fill="#A1A1AA"/>
+  <text x="1188" y="291" fill="#111111" font-size="12" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">871.5 MB</text>
+  <text x="810" y="309" fill="#71717A" font-size="10.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PCIe-saturated baseline</text>
+  <rect x="32" y="348" width="376" height="156" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="50" y="372" fill="#71717A" font-size="10" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">DAILY DRIVER · MAX SPEED</text>
+  <rect x="302" y="359" width="90" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="347" y="372.5" fill="#FFFFFF" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">RECOMMENDED</text>
+  <text x="50" y="400" fill="#111111" font-size="19" font-weight="800" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">TKEX_139G_HQ+</text>
+  <text x="50" y="420" fill="#52525B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">139.5 GiB (4 native shards)</text>
+  <text x="50" y="444" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Target: 2x RTX 3090/4090 (48G) + 128G RAM</text>
+  <text x="50" y="463" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Speed: 39.9 - 44.4 t/s avg (59.7 t/s peak)</text>
+  <text x="50" y="482" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Quality: 77% MATH-500 (+6 pts) · 98% GSM8K</text>
+  <rect x="432" y="348" width="376" height="156" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="450" y="372" fill="#71717A" font-size="10" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MAX PRECISION · ZERO COMPROMISE</text>
+  <rect x="668" y="359" width="124" height="20" rx="5" fill="#18181B"/>
+  <text x="730" y="372.5" fill="#FFFFFF" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PRECISION LEADER</text>
+  <text x="450" y="400" fill="#111111" font-size="19" font-weight="800" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">TKEX_174G_XL</text>
+  <text x="450" y="420" fill="#52525B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">174.3 GiB (5 native shards)</text>
+  <text x="450" y="444" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Target: 2x 3090/4090 or 1x RTX Pro 6000</text>
+  <text x="450" y="463" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Speed: 26.9 - 29.3 t/s avg (41.7 t/s peak)</text>
+  <text x="450" y="482" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Quality: Beats GGUF Q3_K_S 225G on KL</text>
+  <rect x="832" y="348" width="376" height="156" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="850" y="372" fill="#71717A" font-size="10" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">SINGLE-GPU HYBRID WORKSTATION</text>
+  <rect x="1095" y="359" width="97" height="20" rx="5" fill="#18181B"/>
+  <text x="1144" y="372.5" fill="#FFFFFF" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">24-32 GB GPU</text>
+  <text x="850" y="400" fill="#111111" font-size="19" font-weight="800" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">TKEX_139G_HQ+ (1x GPU)</text>
+  <text x="850" y="420" fill="#52525B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">139.5 GiB + NVMe DiskTier</text>
+  <text x="850" y="444" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Target: 1x 3090/4090/5090 (24-32G) + 128G</text>
+  <text x="850" y="463" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Engine: io_uring O_DIRECT + AVX2 TVQ lane</text>
+  <text x="850" y="482" fill="#27272A" font-size="10.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">· Zero cat needed: native multi-shard loader</text>
+  <line x1="32" y1="518" x2="1208" y2="518" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="620" y="543" fill="#52525B" font-size="11.5" font-weight="500" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Dual-GPU S2 layer-split (--ds-split-gpu 20) · Native TKEX0001 v2 Permuted-RHT · DSpark-5 Q8_0 ready</text>
+</svg>

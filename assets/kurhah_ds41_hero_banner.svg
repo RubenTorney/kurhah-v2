@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <pattern id="grid24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E4E4E7" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <pattern id="darkGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#27272A" stroke-width="0.7" opacity="0.7"/>
+    </pattern>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="420" rx="18" fill="#F7F8FA"/>
+  <rect width="1280" height="420" rx="18" fill="url(#grid24)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="17.5" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <rect x="36" y="26" width="535" height="28" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="52" cy="40" r="4.2" fill="#2D6A4F"/>
+  <text x="64" y="44" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">kurhah v2 · release v0.1.0 · deepseek-v4.1-flash-1214 · tkex0001 v2</text>
+  <text x="1244" y="44" fill="#71717A" font-size="12" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Ruben Torney · rubentorney.com</text>
+
+  <!-- Left Monolith Emblem + Title -->
+  <rect x="36" y="84" width="84" height="84" rx="18" fill="#09090B" filter="url(#cardShadow)"/>
+  <rect x="36" y="84" width="84" height="84" rx="18" fill="url(#darkGrid)"/>
+  <rect x="37" y="85" width="82" height="82" rx="17" fill="none" stroke="#27272A" stroke-width="1.5"/>
+  <text x="78" y="143" fill="#FAFAFA" font-size="48" font-weight="900" text-anchor="middle" letter-spacing="-2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">K</text>
+
+  <text x="142" y="118" fill="#111111" font-size="36" font-weight="900" letter-spacing="-1.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Kurhah v2 — DeepSeek-V4.1</text>
+  <text x="142" y="148" fill="#52525B" font-size="15" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">C++20/CUDA engine &amp; TKEX0001 v2 quants for 2x RTX 3090</text>
+
+  <rect x="36" y="196" width="206" height="30" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="48" y="215" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">TKEX0001 v2 Permuted-RHT</text>
+  <rect x="254" y="196" width="153" height="30" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="266" y="215" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Dual-GPU S2 Split</text>
+  <rect x="419" y="196" width="160" height="30" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="431" y="215" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">DSpark-5 Q8_0 Spec</text>
+  <rect x="720" y="76" width="252" height="134" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <rect x="854" y="90" width="104" height="22" rx="6" fill="#2D6A4F"/>
+  <text x="906" y="105" fill="#FFFFFF" font-size="10.5" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2.55x FASTER</text>
+  <text x="738" y="150" fill="#111111" font-size="34" font-weight="800" letter-spacing="-1.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">44.4<tspan font-size="15" font-weight="600" fill="#52525B"> tok/s</tspan></text>
+  <rect x="738" y="170" width="169" height="22" rx="6" fill="#F4F4F5"/>
+  <text x="747" y="185" fill="#27272A" font-size="10.8" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MATH-500 AVG (59.7 PK)</text>
+  <rect x="992" y="76" width="252" height="134" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <rect x="1133" y="90" width="97" height="22" rx="6" fill="#2D6A4F"/>
+  <text x="1182" y="105" fill="#FFFFFF" font-size="10.5" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+6 PTS MATH</text>
+  <text x="1010" y="150" fill="#111111" font-size="34" font-weight="800" letter-spacing="-1.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">92.02<tspan font-size="15" font-weight="600" fill="#52525B"> %</tspan></text>
+  <rect x="1010" y="170" width="142" height="22" rx="6" fill="#F4F4F5"/>
+  <text x="1019" y="185" fill="#27272A" font-size="10.8" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">438/476 REAL TASKS</text>
+  <rect x="720" y="228" width="252" height="134" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <rect x="876" y="242" width="82" height="22" rx="6" fill="#18181B"/>
+  <text x="917" y="257" fill="#FFFFFF" font-size="10.5" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">-56% PCIe</text>
+  <text x="738" y="302" fill="#111111" font-size="34" font-weight="800" letter-spacing="-1.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">139.5<tspan font-size="15" font-weight="600" fill="#52525B"> GiB</tspan></text>
+  <rect x="738" y="322" width="156" height="22" rx="6" fill="#F4F4F5"/>
+  <text x="747" y="337" fill="#27272A" font-size="10.8" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">HQ+ EXPERTS (-69.4G)</text>
+  <rect x="992" y="228" width="252" height="134" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <rect x="1140" y="242" width="90" height="22" rx="6" fill="#2D6A4F"/>
+  <text x="1185" y="257" fill="#FFFFFF" font-size="10.5" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+53% SLOTS</text>
+  <text x="1010" y="302" fill="#111111" font-size="34" font-weight="800" letter-spacing="-1.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">3,830<tspan font-size="15" font-weight="600" fill="#52525B"> slots</tspan></text>
+  <rect x="1010" y="322" width="142" height="22" rx="6" fill="#F4F4F5"/>
+  <text x="1019" y="337" fill="#27272A" font-size="10.8" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2x 3090 VRAM CACHE</text>
+  <rect x="36" y="252" width="654" height="110" rx="14" fill="#111114" stroke="#27272A" filter="url(#cardShadow)"/>
+  <text x="54" y="284" fill="#FAFAFA" font-size="11.0" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">ENGINE  kurhah-serve · DeepSeek-V4.1-Flash-1214 ONLY · sm_80/86/89/120a</text>
+  <text x="54" y="312" fill="#A1A1AA" font-size="11.0" font-weight="500" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">QUANTS  TKEX_139G_HQ+ (4 shards) &amp; TKEX_174G_XL (5 shards) · Beats Unsloth</text>
+  <text x="54" y="340" fill="#A1A1AA" font-size="11.0" font-weight="500" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PROOFS  40L KL + HumanEval-164 + GSM8K-200 + MATH-500-100 + P4 + McNemar CI</text>
+  <line x1="32" y1="378" x2="1248" y2="378" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="640" y="403" fill="#52525B" font-size="11.5" font-weight="500" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">100% open-source · reproducible deterministic benchmarks · github.com/RubenTorney</text>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640">
+  <defs>
+    <pattern id="grid24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E4E4E7" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1240" height="640" rx="18" fill="#F7F8FA"/>
+  <rect width="1240" height="640" rx="18" fill="url(#grid24)"/>
+  <rect x="0.75" y="0.75" width="1238.5" height="638.5" rx="17.5" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <rect x="32" y="24" width="595" height="28" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="48" cy="38" r="4.2" fill="#2D6A4F"/>
+  <text x="60" y="42" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">kurhah v2 · deepseek-v4.1-flash-1214 · 476 live tasks / model · 2x rtx 3090</text>
+  <text x="1208" y="42" fill="#71717A" font-size="12" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Ruben Torney · rubentorney.com</text>
+
+  <text x="32" y="88" fill="#111111" font-size="27" font-weight="800" letter-spacing="-0.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">4-Pillar Quality &amp; Live Speed Duel vs Unsloth UD-IQ3_XXS</text>
+  <text x="32" y="112" fill="#52525B" font-size="13.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Identical 2x RTX 3090 engine (kurhah-serve --ds-split-gpu 20), greedy temp=0.0, byte-identical 1214 tokens, 1,428 total evals.</text>
+
+  <rect x="32" y="134" width="588" height="444" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="54" y="164" fill="#111111" font-size="12.5" font-weight="700" letter-spacing="0.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PILLAR 2 ACCURACY (%) · 476 REAL TASKS / MODEL</text>
+  <rect x="54" y="174" width="12" height="12" rx="3" fill="#111111" stroke="#A1A1AA" stroke-width="0.6"/>
+  <text x="74" y="184" fill="#27272A" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Kurhah TKEX_139G_HQ+ (139.5G)</text>
+  <rect x="54" y="193" width="12" height="12" rx="3" fill="#52525B" stroke="#A1A1AA" stroke-width="0.6"/>
+  <text x="74" y="203" fill="#27272A" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Kurhah TKEX_174G_XL (174.3G)</text>
+  <rect x="54" y="212" width="12" height="12" rx="3" fill="#D4D4D8" stroke="#A1A1AA" stroke-width="0.6"/>
+  <text x="74" y="222" fill="#27272A" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Unsloth UD-IQ3_XXS (208.9G)</text>
+  <text x="54" y="284" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Aggregate (476)</text>
+  <rect x="54" y="292" width="72" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="90" y="305" fill="#FFFFFF" font-size="10.2" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+0.42 pts</text>
+  <rect x="194" y="258" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="258" width="266" height="15" rx="4" fill="#111111"/>
+  <text x="602" y="269.5" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">92.0% (438/476)</text>
+  <rect x="194" y="278" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="278" width="266" height="15" rx="4" fill="#52525B"/>
+  <text x="602" y="289.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">92.0% (438/476)</text>
+  <rect x="194" y="298" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="298" width="265" height="15" rx="4" fill="#D4D4D8"/>
+  <text x="602" y="309.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">91.6% (436/476)</text>
+  <text x="54" y="362" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MATH-500 (100)</text>
+  <rect x="54" y="370" width="72" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="90" y="383" fill="#FFFFFF" font-size="10.2" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+6.0 pts</text>
+  <rect x="194" y="336" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="336" width="223" height="15" rx="4" fill="#111111"/>
+  <text x="602" y="347.5" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">77.0% (77/100)</text>
+  <rect x="194" y="356" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="356" width="214" height="15" rx="4" fill="#52525B"/>
+  <text x="602" y="367.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">74.0% (74/100)</text>
+  <rect x="194" y="376" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="376" width="205" height="15" rx="4" fill="#D4D4D8"/>
+  <text x="602" y="387.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">71.0% (71/100)</text>
+  <text x="54" y="440" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">GSM8K (200)</text>
+  <rect x="54" y="448" width="72" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="90" y="461" fill="#FFFFFF" font-size="10.2" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+0.5 pts</text>
+  <rect x="194" y="414" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="414" width="284" height="15" rx="4" fill="#111111"/>
+  <text x="602" y="425.5" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">98.0% (196/200)</text>
+  <rect x="194" y="434" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="434" width="284" height="15" rx="4" fill="#52525B"/>
+  <text x="602" y="445.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">98.0% (196/200)</text>
+  <rect x="194" y="454" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="454" width="282" height="15" rx="4" fill="#D4D4D8"/>
+  <text x="602" y="465.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">97.5% (195/200)</text>
+  <text x="54" y="518" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">HumanEval (164)</text>
+  <rect x="54" y="526" width="72" height="19" rx="5" fill="#F4F4F5" stroke="#E4E4E7"/>
+  <text x="90" y="539" fill="#52525B" font-size="10.2" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">p=0.50</text>
+  <rect x="194" y="492" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="492" width="279" height="15" rx="4" fill="#111111"/>
+  <text x="602" y="503.5" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">96.3% (158/164)</text>
+  <rect x="194" y="512" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="512" width="279" height="15" rx="4" fill="#52525B"/>
+  <text x="602" y="523.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">96.3% (158/164)</text>
+  <rect x="194" y="532" width="290" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="194" y="532" width="282" height="15" rx="4" fill="#D4D4D8"/>
+  <text x="602" y="543.5" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">97.6% (160/164)</text>
+  <rect x="640" y="134" width="568" height="444" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="662" y="164" fill="#111111" font-size="12.5" font-weight="700" letter-spacing="0.4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">LIVE 2x RTX 3090 DECODE SPEED (AVG / PEAK TOK/S)</text>
+  <text x="662" y="184" fill="#52525B" font-size="11.2" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Solid = sustained avg tok/s  ·  Light bar = peak tok/s</text>
+  <text x="662" y="236" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MATH-500</text>
+  <rect x="662" y="246" width="60" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="692" y="260" fill="#FFFFFF" font-size="10.8" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2.55x</text>
+  <rect x="778" y="212" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="212" width="275" height="16" rx="4" fill="#111111" opacity="0.28"/>
+  <rect x="778" y="212" width="204" height="16" rx="4" fill="#111111"/>
+  <text x="1190" y="224" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">44.4 / 59.7</text>
+  <rect x="778" y="234" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="234" width="192" height="16" rx="4" fill="#52525B" opacity="0.28"/>
+  <rect x="778" y="234" width="134" height="16" rx="4" fill="#52525B"/>
+  <text x="1190" y="246" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">29.2 / 41.7</text>
+  <rect x="778" y="256" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="256" width="125" height="16" rx="4" fill="#D4D4D8" opacity="0.28"/>
+  <rect x="778" y="256" width="80" height="16" rx="4" fill="#D4D4D8"/>
+  <text x="1190" y="268" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">17.4 / 27.3</text>
+  <text x="662" y="324" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">HumanEval</text>
+  <rect x="662" y="334" width="60" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="692" y="348" fill="#FFFFFF" font-size="10.8" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2.27x</text>
+  <rect x="778" y="300" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="300" width="255" height="16" rx="4" fill="#111111" opacity="0.28"/>
+  <rect x="778" y="300" width="194" height="16" rx="4" fill="#111111"/>
+  <text x="1190" y="312" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">42.2 / 55.3</text>
+  <rect x="778" y="322" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="322" width="176" height="16" rx="4" fill="#52525B" opacity="0.28"/>
+  <rect x="778" y="322" width="124" height="16" rx="4" fill="#52525B"/>
+  <text x="1190" y="334" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">26.9 / 38.2</text>
+  <rect x="778" y="344" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="344" width="116" height="16" rx="4" fill="#D4D4D8" opacity="0.28"/>
+  <rect x="778" y="344" width="85" height="16" rx="4" fill="#D4D4D8"/>
+  <text x="1190" y="356" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">18.6 / 25.2</text>
+  <text x="662" y="412" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">GSM8K</text>
+  <rect x="662" y="422" width="60" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="692" y="436" fill="#FFFFFF" font-size="10.8" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2.38x</text>
+  <rect x="778" y="388" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="388" width="223" height="16" rx="4" fill="#111111" opacity="0.28"/>
+  <rect x="778" y="388" width="184" height="16" rx="4" fill="#111111"/>
+  <text x="1190" y="400" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">40.0 / 48.4</text>
+  <rect x="778" y="410" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="410" width="158" height="16" rx="4" fill="#52525B" opacity="0.28"/>
+  <rect x="778" y="410" width="127" height="16" rx="4" fill="#52525B"/>
+  <text x="1190" y="422" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">27.6 / 34.3</text>
+  <rect x="778" y="432" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="432" width="108" height="16" rx="4" fill="#D4D4D8" opacity="0.28"/>
+  <rect x="778" y="432" width="77" height="16" rx="4" fill="#D4D4D8"/>
+  <text x="1190" y="444" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">16.8 / 23.5</text>
+  <text x="662" y="500" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">P4 + DSpark5</text>
+  <rect x="662" y="510" width="60" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="692" y="524" fill="#FFFFFF" font-size="10.8" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">1.99x</text>
+  <rect x="778" y="476" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="476" width="175" height="16" rx="4" fill="#111111" opacity="0.28"/>
+  <rect x="778" y="476" width="168" height="16" rx="4" fill="#111111"/>
+  <text x="1190" y="488" fill="#111111" font-size="11" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">36.5 / 38.0</text>
+  <rect x="778" y="498" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="498" width="122" height="16" rx="4" fill="#52525B" opacity="0.28"/>
+  <rect x="778" y="498" width="110" height="16" rx="4" fill="#52525B"/>
+  <text x="1190" y="510" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">23.9 / 26.5</text>
+  <rect x="778" y="520" width="286" height="16" rx="4" fill="#F4F4F5"/>
+  <rect x="778" y="520" width="91" height="16" rx="4" fill="#D4D4D8" opacity="0.28"/>
+  <rect x="778" y="520" width="84" height="16" rx="4" fill="#D4D4D8"/>
+  <text x="1190" y="532" fill="#52525B" font-size="11" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">18.4 / 19.8</text>
+  <line x1="32" y1="598" x2="1208" y2="598" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="620" y="623" fill="#52525B" font-size="11.5" font-weight="500" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Exact McNemar p &gt;= 0.05 on all 12 pairs (statistical parity) · Kurhah beats Unsloth aggregate (438 vs 436) at 2.3-2.55x speed</text>
+</svg>

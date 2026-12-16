@@ -1,0 +1,9 @@
+build*/
+__pycache__/
+*.pyc
+*.o
+*.a
+*.so
+*.err
+models/
+.DS_Store
